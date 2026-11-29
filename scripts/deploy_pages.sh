@@ -157,6 +157,18 @@ if [ "$DID_COMMIT" -eq 1 ]; then
   for attempt in 1 2 3; do
     if [ "$attempt" -gt 1 ]; then
       echo "push再試行前にfetch + rebaseでoriginの最新状態を取り込みます..."
+      # 2026-11-29追加(Q028・H195再発防止): tomorrow_preliminary.json等、この
+      # スクリプト以外の定期再生成処理が書き込んだ未コミットの変更が残っていると、
+      # `git rebase`が「You have unstaged changes」で失敗し、本来無関係なデプロイ
+      # まで止まることをH195で確認した(sandboxで再現・修正を確認済み)。このリポジトリ
+      # は生成物のJSON/HTMLのみで人間が手編集するファイルは無い前提
+      # (high_frequency_result_sync.pyのcommit_pending_changes_before_sync()と同じ
+      # 前提)のため、対象ファイル以外の未コミット変更を安全に先にcommitしてrebaseを通す。
+      if [ -n "$(git status --porcelain)" ]; then
+        echo "他処理の未コミット変更を検出。rebase前に先にcommitします。"
+        git add -A
+        git commit -m "Auto-commit: pending regenerated files before rebase ($(date '+%Y-%m-%d %H:%M:%S %Z'))"
+      fi
       if ! git fetch origin "$BRANCH"; then
         echo "fetch失敗。ネットワークの一時的な問題の可能性があるため、そのまま再試行します。"
       elif ! git rebase "origin/$BRANCH"; then
