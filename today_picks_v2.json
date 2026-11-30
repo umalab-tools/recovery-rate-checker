@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 19:00",
+  "updated_at": "2026-11-30 19:20",
   "date": "20261130",
   "total_races_analyzed": 15,
   "races": [
@@ -465,24 +465,24 @@
           "name": "プラウドメアリー",
           "prob": 0.781,
           "waku": 5,
-          "win_odds_at_prediction": 2.4,
-          "place_odds_at_prediction": 1.6
+          "win_odds_at_prediction": 2.9,
+          "place_odds_at_prediction": 1.2
         },
         {
           "no": 4,
           "name": "ナックジャスパー",
           "prob": 0.439,
           "waku": 3,
-          "win_odds_at_prediction": 4.6,
-          "place_odds_at_prediction": 1.9
+          "win_odds_at_prediction": 3.0,
+          "place_odds_at_prediction": 1.5
         },
         {
-          "no": 1,
-          "name": "サントグラール",
-          "prob": 0.351,
-          "waku": 1,
-          "win_odds_at_prediction": 7.7,
-          "place_odds_at_prediction": 2.0
+          "no": 12,
+          "name": "ヨドギミ",
+          "prob": 0.416,
+          "waku": 7,
+          "win_odds_at_prediction": 7.4,
+          "place_odds_at_prediction": 1.8
         }
       ],
       "bottom4": [
@@ -499,7 +499,7 @@
         {
           "no": 3,
           "name": "ハヤマデイズ",
-          "bottom4_prob": 0.404
+          "bottom4_prob": 0.521
         },
         {
           "no": 7,
@@ -528,7 +528,7 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-11-30 19:00"
+      "predicted_at": "2026-11-30 19:20"
     },
     {
       "track": "帯広ば",
@@ -585,72 +585,77 @@
         {
           "no": 8,
           "name": "サトノリリウム",
-          "prob": 0.777,
+          "prob": 0.77,
           "waku": 8,
-          "win_odds_at_prediction": 1.6,
+          "win_odds_at_prediction": 1.4,
           "place_odds_at_prediction": 1.0
         },
         {
           "no": 7,
           "name": "ドキドキ",
-          "prob": 0.59,
+          "prob": 0.626,
           "waku": 7,
-          "win_odds_at_prediction": 6.5,
-          "place_odds_at_prediction": 1.5
+          "win_odds_at_prediction": 7.0,
+          "place_odds_at_prediction": 1.6
         },
         {
           "no": 3,
           "name": "ホワイトマジック",
-          "prob": 0.385,
+          "prob": 0.401,
           "waku": 3,
-          "win_odds_at_prediction": 6.6,
-          "place_odds_at_prediction": 1.2
+          "win_odds_at_prediction": 8.0,
+          "place_odds_at_prediction": 1.4
         }
       ],
       "bottom4": [
         {
-          "no": 5,
-          "name": "ランプロン",
-          "bottom4_prob": 0.864
-        },
-        {
           "no": 6,
           "name": "ハードワイヤード",
-          "bottom4_prob": 0.818
+          "bottom4_prob": 0.849
+        },
+        {
+          "no": 5,
+          "name": "ランプロン",
+          "bottom4_prob": 0.825
         },
         {
           "no": 1,
           "name": "コスモソンジュ",
-          "bottom4_prob": 0.602
+          "bottom4_prob": 0.607
         },
         {
           "no": 2,
           "name": "ゴールデンブザー",
-          "bottom4_prob": 0.441
+          "bottom4_prob": 0.453
         }
       ],
       "wide_candidate": {
         "combo": "8-7",
-        "odds_low": 1.8,
+        "odds_low": 1.7,
         "odds_high": 2.0
       },
-      "calibrated_prob": 0.4538,
+      "calibrated_prob": 0.4958,
       "decision": "見送り",
       "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
       "suggested_virtual_stake": null,
-      "confidence": 0.777,
+      "confidence": 0.77,
       "validated_recommendation": {
-        "qualifies": false,
+        "qualifies": true,
         "bet_type": "複勝",
-        "horse_no": null,
-        "horse_name": null,
-        "model_prob": null,
-        "win_odds_at_prediction": null,
-        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
-        "backtest_reference": null
+        "horse_no": 8,
+        "horse_name": "サトノリリウム",
+        "model_prob": 0.77,
+        "win_odds_at_prediction": 1.4,
+        "place_odds_at_prediction": 1.0,
+        "breakeven_place_odds": 1.298,
+        "ev_place_per_100yen": -23.0,
+        "ev_tansho_per_100yen": null,
+        "ev_tansho_note": "単勝専用の勝率モデルが無いため単勝の期待値は算出していません(捏造防止)",
+        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当",
+        "backtest_reference": "n=386、ROI94.46%、95%信頼区間[91.65,97.05](2026-10-08〜11-11、購入時点オッズによるバックテスト。実購入の確定成績ではない)"
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-11-30 19:00"
+      "predicted_at": "2026-11-30 19:20"
     },
     {
       "track": "帯広ば",
@@ -709,24 +714,24 @@
           "name": "ウォークアップ",
           "prob": 0.547,
           "waku": 6,
-          "win_odds_at_prediction": 4.1,
-          "place_odds_at_prediction": 2.1
+          "win_odds_at_prediction": 4.2,
+          "place_odds_at_prediction": 1.9
         },
         {
           "no": 10,
           "name": "キトン",
           "prob": 0.543,
           "waku": 7,
-          "win_odds_at_prediction": 3.3,
-          "place_odds_at_prediction": 1.6
+          "win_odds_at_prediction": 3.0,
+          "place_odds_at_prediction": 1.8
         },
         {
           "no": 2,
           "name": "ヴュルディヒ",
           "prob": 0.407,
           "waku": 2,
-          "win_odds_at_prediction": 6.3,
-          "place_odds_at_prediction": 1.8
+          "win_odds_at_prediction": 6.6,
+          "place_odds_at_prediction": 1.7
         }
       ],
       "bottom4": [
@@ -746,15 +751,15 @@
           "bottom4_prob": 0.549
         },
         {
-          "no": 3,
-          "name": "スルガダイナゴン",
-          "bottom4_prob": 0.274
+          "no": 1,
+          "name": "サンディエゴ",
+          "bottom4_prob": 0.276
         }
       ],
       "wide_candidate": {
         "combo": "7-10",
-        "odds_low": 4.6,
-        "odds_high": 5.1
+        "odds_low": 3.7,
+        "odds_high": 4.0
       },
       "calibrated_prob": 0.2917,
       "decision": "見送り",
@@ -772,13 +777,13 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-11-30 19:00"
+      "predicted_at": "2026-11-30 19:20"
     }
   ],
   "total_races_scheduled": 47,
-  "total_races_finished": 41,
+  "total_races_finished": 42,
   "total_races_unpredictable": 0,
-  "odds_age_minutes": 0.0,
+  "odds_age_minutes": 0.2,
   "odds_stale": false,
   "n_deferred_far_future_races": 0,
   "verified_roi_status": "回収率100%超えの統計的根拠は確認されていません(直近の時系列バックテストn=1,767件、95%信頼区間上限84.7%)。",
