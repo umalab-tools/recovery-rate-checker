@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 23:59",
+  "updated_at": "2026-12-01 00:14",
   "data_tiers_note": "本サイトのデータは集計期間が異なる3種類を明確に区別する。(1)過去データ・学習・検証件数=races表/features表の全期間(10万件規模、研究用バックテスト)。(2)本番予想56日分精算=predictions/all_predictions_history.csv(2026-08-26~、track_data_auditとstrategy_settlementが対象)。(3)直近の本番ログ=predictions/published_picks_log.csv(直近7日・数十件、production_real_results_status)。(3)を(1)(2)の代わりに表示しないこと。",
   "track_data_audit": {
     "status": "ok",
@@ -1801,40 +1801,40 @@
     }
   },
   "paper_trading_summary": {
-    "updated_at": "最終更新: 2026-11-30 00:05（自動更新）",
-    "total_n": "933件",
-    "total_days": "72日",
-    "total_hit_rate": "55.5%",
-    "total_roi": "90.95%",
-    "balance": "91,560円",
+    "updated_at": "最終更新: 2026-12-01 00:07（自動更新）",
+    "total_n": "945件",
+    "total_days": "73日",
+    "total_hit_rate": "55.9%",
+    "total_roi": "93.49%",
+    "balance": "93,850円",
     "condition_rows": [
       [
         "Tier A（単勝1.0-1.2倍・予測1位）",
-        "337",
-        "92.3%",
-        "95.96%",
+        "343",
+        "92.4%",
+        "96.09%",
         "2"
       ],
       [
         "EVルール（EV≧1.2）",
-        "286",
-        "53.5%",
-        "80.45%",
+        "287",
+        "53.7%",
+        "81.29%",
         "6"
       ],
       [
         "新ルール（AI評価差-1×単勝4-10倍）",
-        "310",
-        "17.4%",
-        "95.19%",
+        "315",
+        "18.1%",
+        "101.78%",
         "32"
       ],
       [
         "B候補（馬体重450-480kg×単勝16-18倍）",
-        "313",
+        "315",
         "2.9%",
-        "46.1%",
-        "63"
+        "45.81%",
+        "65"
       ]
     ],
     "source": "track-record.html(Paper Trading、仮想購入・実際のお金ではない)"
