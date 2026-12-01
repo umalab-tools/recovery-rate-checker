@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 07:25",
+  "updated_at": "2026-12-02 07:40",
   "data_tiers_note": "本サイトのデータは集計期間が異なる3種類を明確に区別する。(1)過去データ・学習・検証件数=races表/features表の全期間(10万件規模、研究用バックテスト)。(2)本番予想56日分精算=predictions/all_predictions_history.csv(2026-08-26~、track_data_auditとstrategy_settlementが対象)。(3)直近の本番ログ=predictions/published_picks_log.csv(直近7日・数十件、production_real_results_status)。(3)を(1)(2)の代わりに表示しないこと。",
   "track_data_audit": {
     "status": "ok",
@@ -193,15 +193,15 @@
     ]
   },
   "strategy_settlement": {
-    "prediction_log_date_range": "20260826~20261201(74日分)",
-    "n_races_settlement_eligible": 3014,
+    "prediction_log_date_range": "20260826~20261202(75日分)",
+    "n_races_settlement_eligible": 3015,
     "n_leak_violations_excluded": 789,
     "overall_by_strategy": {
       "A_単勝◎": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2791,
-        "n_unsettled": 14,
+        "n_unsettled": 15,
         "n_hit": 1212,
         "hit_rate_pct": 43.43,
         "bet_total_yen": 279100.0,
@@ -212,10 +212,10 @@
         "insufficient_sample": false
       },
       "B_複勝◎": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2791,
-        "n_unsettled": 14,
+        "n_unsettled": 15,
         "n_hit": 2086,
         "hit_rate_pct": 74.74,
         "bet_total_yen": 279100.0,
@@ -226,10 +226,10 @@
         "insufficient_sample": false
       },
       "C_ワイド◎○": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2613,
-        "n_unsettled": 192,
+        "n_unsettled": 193,
         "n_hit": 1069,
         "hit_rate_pct": 40.91,
         "bet_total_yen": 261300.0,
@@ -240,10 +240,10 @@
         "insufficient_sample": false
       },
       "D_ワイド◎▲": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2612,
-        "n_unsettled": 193,
+        "n_unsettled": 194,
         "n_hit": 821,
         "hit_rate_pct": 31.43,
         "bet_total_yen": 261200.0,
@@ -254,10 +254,10 @@
         "insufficient_sample": false
       },
       "E_ワイドBOX": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2612,
-        "n_unsettled": 193,
+        "n_unsettled": 194,
         "n_hit": 1748,
         "hit_rate_pct": 66.92,
         "bet_total_yen": 783600.0,
@@ -268,7 +268,7 @@
         "insufficient_sample": false
       },
       "F_既存ベストフィルター": {
-        "n_predicted": 2805,
+        "n_predicted": 2806,
         "n_purchased": 763,
         "n_settled": 762,
         "n_unsettled": 1,
@@ -282,10 +282,10 @@
         "insufficient_sample": false
       },
       "G_3連複": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2605,
-        "n_unsettled": 200,
+        "n_unsettled": 201,
         "n_hit": 346,
         "hit_rate_pct": 13.28,
         "bet_total_yen": 260500.0,
@@ -296,10 +296,10 @@
         "insufficient_sample": false
       },
       "H_3連単": {
-        "n_predicted": 2805,
-        "n_purchased": 2805,
+        "n_predicted": 2806,
+        "n_purchased": 2806,
         "n_settled": 2605,
-        "n_unsettled": 200,
+        "n_unsettled": 201,
         "n_hit": 95,
         "hit_rate_pct": 3.65,
         "bet_total_yen": 260500.0,
@@ -655,10 +655,10 @@
       },
       "大井": {
         "A_単勝◎": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 231,
-          "n_unsettled": 1,
+          "n_unsettled": 2,
           "n_hit": 99,
           "hit_rate_pct": 42.86,
           "bet_total_yen": 23100.0,
@@ -669,10 +669,10 @@
           "insufficient_sample": false
         },
         "B_複勝◎": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 231,
-          "n_unsettled": 1,
+          "n_unsettled": 2,
           "n_hit": 161,
           "hit_rate_pct": 69.7,
           "bet_total_yen": 23100.0,
@@ -683,10 +683,10 @@
           "insufficient_sample": false
         },
         "C_ワイド◎○": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 218,
-          "n_unsettled": 14,
+          "n_unsettled": 15,
           "n_hit": 75,
           "hit_rate_pct": 34.4,
           "bet_total_yen": 21800.0,
@@ -697,10 +697,10 @@
           "insufficient_sample": false
         },
         "D_ワイド◎▲": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 218,
-          "n_unsettled": 14,
+          "n_unsettled": 15,
           "n_hit": 57,
           "hit_rate_pct": 26.15,
           "bet_total_yen": 21800.0,
@@ -711,10 +711,10 @@
           "insufficient_sample": false
         },
         "E_ワイドBOX": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 218,
-          "n_unsettled": 14,
+          "n_unsettled": 15,
           "n_hit": 129,
           "hit_rate_pct": 59.17,
           "bet_total_yen": 65400.0,
@@ -725,7 +725,7 @@
           "insufficient_sample": false
         },
         "F_既存ベストフィルター": {
-          "n_predicted": 232,
+          "n_predicted": 233,
           "n_purchased": 51,
           "n_settled": 51,
           "n_unsettled": 0,
@@ -739,10 +739,10 @@
           "insufficient_sample": false
         },
         "G_3連複": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 218,
-          "n_unsettled": 14,
+          "n_unsettled": 15,
           "n_hit": 23,
           "hit_rate_pct": 10.55,
           "bet_total_yen": 21800.0,
@@ -753,10 +753,10 @@
           "insufficient_sample": false
         },
         "H_3連単": {
-          "n_predicted": 232,
-          "n_purchased": 232,
+          "n_predicted": 233,
+          "n_purchased": 233,
           "n_settled": 218,
-          "n_unsettled": 14,
+          "n_unsettled": 15,
           "n_hit": 4,
           "hit_rate_pct": 1.83,
           "bet_total_yen": 21800.0,
