@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06 17:45",
+  "updated_at": "2026-12-06 17:55",
   "date": "20261206",
-  "total_races_analyzed": 13,
+  "total_races_analyzed": 12,
   "races": [
     {
       "track": "帯広ば",
@@ -542,98 +542,11 @@
       },
       "model_version": "banei_reference_v1",
       "predicted_at": "2026-12-06 12:14:52"
-    },
-    {
-      "track": "佐賀",
-      "race_no": 10,
-      "post_time": "20:10",
-      "頭数": 8,
-      "bet_type": "ワイド",
-      "top3": [
-        {
-          "no": 3,
-          "name": "フラクタル",
-          "prob": 0.844,
-          "waku": 3,
-          "win_odds_at_prediction": 2.0,
-          "place_odds_at_prediction": 1.0
-        },
-        {
-          "no": 6,
-          "name": "ニフェーデービル",
-          "prob": 0.696,
-          "waku": 6,
-          "win_odds_at_prediction": 2.0,
-          "place_odds_at_prediction": 2.0
-        },
-        {
-          "no": 4,
-          "name": "ゴイゴイスー",
-          "prob": 0.53,
-          "waku": 4,
-          "win_odds_at_prediction": 11.9,
-          "place_odds_at_prediction": 1.2
-        }
-      ],
-      "bottom4": [
-        {
-          "no": 7,
-          "name": "ボブズヤアンクル",
-          "bottom4_prob": 0.844
-        },
-        {
-          "no": 9,
-          "name": "サムシンググレート",
-          "bottom4_prob": 0.723
-        },
-        {
-          "no": 1,
-          "name": "タケノオーカン",
-          "bottom4_prob": 0.609
-        },
-        {
-          "no": 2,
-          "name": "ナチュラルターン",
-          "bottom4_prob": 0.576
-        }
-      ],
-      "wide_candidate": {
-        "combo": "3-6",
-        "odds_low": 1.3,
-        "odds_high": 1.4
-      },
-      "calibrated_prob": 0.575,
-      "decision": "見送り",
-      "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
-      "suggested_virtual_stake": null,
-      "confidence": 0.844,
-      "validated_recommendation": {
-        "qualifies": false,
-        "bet_type": "複勝",
-        "horse_no": null,
-        "horse_name": null,
-        "model_prob": null,
-        "win_odds_at_prediction": null,
-        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
-        "backtest_reference": null
-      },
-      "model_version": "model_e_top3",
-      "predicted_at": "2026-12-06 17:45"
     }
   ],
-  "total_races_scheduled": 35,
-  "total_races_finished": 13,
-  "total_races_unpredictable": 9,
   "odds_age_minutes": 0.0,
   "odds_stale": false,
-  "n_deferred_far_future_races": 3,
-  "verified_roi_status": "回収率100%超えの統計的根拠は確認されていません(直近の時系列バックテストn=1,767件、95%信頼区間上限84.7%)。",
-  "model_confirmed_profitable": false,
-  "history_summary": {
-    "n_published_total": 1257,
-    "n_skipped": 1257,
-    "n_bought": 0,
-    "n_confirmed": 1184,
-    "roi_bought": null
-  }
+  "total_races_scheduled": 35,
+  "total_races_finished": 13,
+  "total_races_unpredictable": 10
 }
