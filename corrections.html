@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>訂正履歴 | UMALAB</title>
+<meta name="description" content="公開した予想・成績を訂正した内容と理由の記録">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0a0c; --surface:#15141a; --surface2:#1b1a22; --border:#2c2a35;
+    --gold:#d4af37; --gold-soft:#8a7230; --gold-bg:#2a2210;
+    --text:#f3efe3; --text-dim:#a39f8e; --text-faint:#6e6a5d;
+    --red:#e2867d; --red-bg:#2e1512;
+    --green:#8fd4a8; --green-bg:#10281a;
+    --blue:#8fb8d4; --blue-bg:#101e28;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%;}
+  .wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px;}
+  h1{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:clamp(18px,5.5vw,24px);margin:0 0 4px;color:var(--gold);letter-spacing:.02em;}
+  .sub{font-size:12px;color:var(--text-dim);margin:0 0 16px;}
+  .mono{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums;}
+  .updated{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--text-faint);margin-bottom:10px;}
+  nav.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 16px;padding-bottom:4px;-webkit-overflow-scrolling:touch;}
+  nav.tabs a{flex:0 0 auto;font-size:12px;color:var(--text-dim);text-decoration:none;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:12px 16px;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;}
+  nav.tabs a.active{color:var(--gold);border-color:var(--gold-soft);background:var(--gold-bg);}
+  .filters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;}
+  .filters select{flex:1;min-width:120px;min-height:44px;background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:0 10px;font-size:13px;}
+  .warn{background:var(--red-bg);color:var(--red);border-radius:10px;padding:10px 12px;font-size:12px;margin-bottom:12px;}
+  .race-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:8px;}
+  .race-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px;}
+  .race-name{font-weight:700;font-size:14px;}
+  .race-time{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--text-dim);white-space:nowrap;}
+  .badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:4px;}
+  .badge.hit{background:var(--green-bg);color:var(--green);}
+  .badge.miss{background:var(--red-bg);color:var(--red);}
+  .badge.pending{background:var(--blue-bg);color:var(--blue);}
+  .grid-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:12px;color:var(--text-dim);margin-top:6px;}
+  .grid-row b{color:var(--text);}
+  .empty{color:var(--text-faint);font-size:12.5px;padding:14px 0;text-align:center;}
+  footer{font-size:11px;color:var(--text-faint);text-align:center;margin-top:30px;}
+  .entry{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:12px;font-size:13px;}
+  .entry h2{font-size:15px;margin:0 0 8px;}
+  .entry h3{font-size:13px;margin:14px 0 4px;color:var(--text-dim);}
+  .entry p,.entry ul{margin:0 0 8px;}
+  .entry ul{padding-left:20px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>訂正履歴</h1>
+  <p class="sub">公開した予想・成績を訂正したときの内容と理由を記録しています</p>
+  <nav class="tabs">
+    <a href="dashboard.html">ダッシュボード</a>
+    <a href="race-results.html">競馬場別結果</a>
+    <a href="today-picks.html">当日予想(詳細)</a>
+    <a href="corrections.html" class="active">訂正履歴</a>
+  </nav>
+
+  <article class="entry">
+    <h2>2026年12月20日　発走後の予想13レースを成績から除外</h2>
+    <p>発走前に公開できていなかった予想が、公開成績に含まれていました。事前の予想とはいえないため、次の13レースを除外しました。</p>
+
+    <h3>発走後に作成した予想（8レース）</h3>
+    <ul><li>2026年12月20日　帯広ば 1R〜8R</li></ul>
+    <p>予想を作る処理が日中に止まり、17時55分に再開した際、発走済みのレースの予想も作成・公開していました。同日18時42分に修正しました。</p>
+
+    <h3>公開が発走時刻を過ぎていた予想（5レース）</h3>
+    <ul>
+      <li>2026年11月14日　帯広ば 1R・2R</li>
+      <li>2026年11月24日　水沢 1R</li>
+      <li>2026年11月25日　園田 1R</li>
+      <li>2026年11月26日　園田 1R</li>
+    </ul>
+    <p>上の8レースと同じ基準で過去の記録を確認し、見つかったものです。</p>
+
+    <h3>成績への影響</h3>
+    <p>13レースはすべて「見送り」の扱いで、仮想購入の金額・回収率に変更はありません。元の記録は削除せずに保管しています。</p>
+
+    <h3>再発防止</h3>
+    <p>発走時刻以降に作成・公開した予想は、自動的に公開と集計の対象から外すようにしました。</p>
+  </article>
+
+  <footer>
+    このサイトの成績はシミュレーション(仮想購入)です。実際の馬券購入はユーザー自身の判断と責任で行ってください。
+  </footer>
+</div>
+</body>
+</html>
