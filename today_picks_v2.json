@@ -1,167 +1,8 @@
 {
-  "updated_at": "2026-12-21 12:10",
+  "updated_at": "2026-12-21 12:35",
   "date": "20261221",
-  "total_races_analyzed": 11,
+  "total_races_analyzed": 12,
   "races": [
-    {
-      "track": "水沢",
-      "race_no": 4,
-      "post_time": "12:10",
-      "頭数": 12,
-      "bet_type": "ワイド",
-      "top3": [
-        {
-          "no": 5,
-          "name": "スーパーハイウェイ",
-          "prob": 0.727,
-          "waku": 5,
-          "win_odds_at_prediction": 1.3,
-          "place_odds_at_prediction": 1.0
-        },
-        {
-          "no": 1,
-          "name": "モーニングタンポポ",
-          "prob": 0.53,
-          "waku": 1,
-          "win_odds_at_prediction": 5.8,
-          "place_odds_at_prediction": 1.4
-        },
-        {
-          "no": 10,
-          "name": "マリーオラス",
-          "prob": 0.405,
-          "waku": 7,
-          "win_odds_at_prediction": 8.5,
-          "place_odds_at_prediction": 1.3
-        }
-      ],
-      "bottom4": [
-        {
-          "no": 8,
-          "name": "アユツリー",
-          "bottom4_prob": 0.713
-        },
-        {
-          "no": 7,
-          "name": "ゴールデンレディー",
-          "bottom4_prob": 0.516
-        },
-        {
-          "no": 9,
-          "name": "ディフューズ",
-          "bottom4_prob": 0.495
-        },
-        {
-          "no": 11,
-          "name": "ベアビリーブ",
-          "bottom4_prob": 0.47
-        }
-      ],
-      "wide_candidate": {
-        "combo": "5-1",
-        "odds_low": 1.7,
-        "odds_high": 2.0
-      },
-      "calibrated_prob": 0.4454,
-      "decision": "見送り",
-      "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
-      "suggested_virtual_stake": null,
-      "confidence": 0.727,
-      "validated_recommendation": {
-        "qualifies": true,
-        "bet_type": "複勝",
-        "horse_no": 5,
-        "horse_name": "スーパーハイウェイ",
-        "model_prob": 0.727,
-        "win_odds_at_prediction": 1.3,
-        "place_odds_at_prediction": 1.0,
-        "breakeven_place_odds": 1.376,
-        "ev_place_per_100yen": -27.3,
-        "ev_tansho_per_100yen": null,
-        "ev_tansho_note": "単勝専用の勝率モデルが無いため単勝の期待値は算出していません(捏造防止)",
-        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当",
-        "backtest_reference": "n=386、ROI94.46%、95%信頼区間[91.65,97.05](2026-10-08〜11-11、購入時点オッズによるバックテスト。実購入の確定成績ではない)"
-      },
-      "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
-    },
-    {
-      "track": "浦和",
-      "race_no": 1,
-      "post_time": "12:20",
-      "頭数": 11,
-      "bet_type": "ワイド",
-      "top3": [
-        {
-          "no": 10,
-          "name": "メイショウジェゼロ",
-          "prob": 0.74,
-          "waku": 8,
-          "win_odds_at_prediction": 1.8,
-          "place_odds_at_prediction": 1.0
-        },
-        {
-          "no": 6,
-          "name": "タイシタモンダロ",
-          "prob": 0.526,
-          "waku": 6,
-          "win_odds_at_prediction": 4.3,
-          "place_odds_at_prediction": 1.3
-        },
-        {
-          "no": 1,
-          "name": "コロディア",
-          "prob": 0.501,
-          "waku": 1,
-          "win_odds_at_prediction": 5.0,
-          "place_odds_at_prediction": 1.6
-        }
-      ],
-      "bottom4": [
-        {
-          "no": 5,
-          "name": "シェナリオン",
-          "bottom4_prob": 0.791
-        },
-        {
-          "no": 8,
-          "name": "オトメノワルツ",
-          "bottom4_prob": 0.714
-        },
-        {
-          "no": 11,
-          "name": "キミカワイイネ",
-          "bottom4_prob": 0.648
-        },
-        {
-          "no": 4,
-          "name": "ナリタアンビション",
-          "bottom4_prob": 0.422
-        }
-      ],
-      "wide_candidate": {
-        "combo": "10-6",
-        "odds_low": 1.8,
-        "odds_high": 2.1
-      },
-      "calibrated_prob": 0.4454,
-      "decision": "見送り",
-      "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
-      "suggested_virtual_stake": null,
-      "confidence": 0.74,
-      "validated_recommendation": {
-        "qualifies": false,
-        "bet_type": "複勝",
-        "horse_no": null,
-        "horse_name": null,
-        "model_prob": null,
-        "win_odds_at_prediction": null,
-        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
-        "backtest_reference": null
-      },
-      "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
-    },
     {
       "track": "水沢",
       "race_no": 5,
@@ -170,28 +11,28 @@
       "bet_type": "ワイド",
       "top3": [
         {
-          "no": 3,
-          "name": "オーケースマイル",
-          "prob": 0.728,
-          "waku": 3,
-          "win_odds_at_prediction": 4.4,
-          "place_odds_at_prediction": 1.4
-        },
-        {
-          "no": 5,
-          "name": "フエルテテソーロ",
-          "prob": 0.529,
-          "waku": 5,
-          "win_odds_at_prediction": 4.8,
-          "place_odds_at_prediction": 1.8
-        },
-        {
           "no": 8,
           "name": "ディスクリプション",
-          "prob": 0.478,
+          "prob": 0.743,
           "waku": 7,
-          "win_odds_at_prediction": 5.2,
-          "place_odds_at_prediction": 3.2
+          "win_odds_at_prediction": 3.3,
+          "place_odds_at_prediction": 1.3
+        },
+        {
+          "no": 6,
+          "name": "マッシリア",
+          "prob": 0.61,
+          "waku": 6,
+          "win_odds_at_prediction": 3.4,
+          "place_odds_at_prediction": 1.3
+        },
+        {
+          "no": 3,
+          "name": "オーケースマイル",
+          "prob": 0.498,
+          "waku": 3,
+          "win_odds_at_prediction": 4.3,
+          "place_odds_at_prediction": 1.5
         }
       ],
       "bottom4": [
@@ -201,31 +42,31 @@
           "bottom4_prob": 0.82
         },
         {
+          "no": 4,
+          "name": "グレコ",
+          "bottom4_prob": 0.559
+        },
+        {
           "no": 9,
           "name": "ネクストレベル",
-          "bottom4_prob": 0.599
+          "bottom4_prob": 0.522
         },
         {
           "no": 10,
           "name": "タイキモンストル",
           "bottom4_prob": 0.502
-        },
-        {
-          "no": 4,
-          "name": "グレコ",
-          "bottom4_prob": 0.477
         }
       ],
       "wide_candidate": {
-        "combo": "3-5",
-        "odds_low": 4.4,
-        "odds_high": 4.9
+        "combo": "8-6",
+        "odds_low": 3.4,
+        "odds_high": 3.8
       },
-      "calibrated_prob": 0.4454,
+      "calibrated_prob": 0.4538,
       "decision": "見送り",
       "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
       "suggested_virtual_stake": null,
-      "confidence": 0.728,
+      "confidence": 0.743,
       "validated_recommendation": {
         "qualifies": false,
         "bet_type": "複勝",
@@ -237,7 +78,7 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "浦和",
@@ -251,52 +92,52 @@
           "name": "ジーティージェミル",
           "prob": 0.69,
           "waku": 3,
-          "win_odds_at_prediction": 2.3,
+          "win_odds_at_prediction": 1.5,
+          "place_odds_at_prediction": 1.0
+        },
+        {
+          "no": 2,
+          "name": "デアトゥノウ",
+          "prob": 0.427,
+          "waku": 2,
+          "win_odds_at_prediction": 6.7,
+          "place_odds_at_prediction": 2.1
+        },
+        {
+          "no": 12,
+          "name": "ゼフィリア",
+          "prob": 0.422,
+          "waku": 8,
+          "win_odds_at_prediction": 6.4,
           "place_odds_at_prediction": 1.2
-        },
-        {
-          "no": 4,
-          "name": "マイネルラジェム",
-          "prob": 0.528,
-          "waku": 4,
-          "win_odds_at_prediction": 6.3,
-          "place_odds_at_prediction": 2.4
-        },
-        {
-          "no": 5,
-          "name": "ケイジ",
-          "prob": 0.476,
-          "waku": 5,
-          "win_odds_at_prediction": 8.6,
-          "place_odds_at_prediction": 5.1
         }
       ],
       "bottom4": [
         {
-          "no": 7,
-          "name": "ナンヨーラーク",
-          "bottom4_prob": 0.77
-        },
-        {
           "no": 11,
           "name": "イエローガーデン",
-          "bottom4_prob": 0.627
+          "bottom4_prob": 0.736
+        },
+        {
+          "no": 7,
+          "name": "ナンヨーラーク",
+          "bottom4_prob": 0.717
         },
         {
           "no": 1,
           "name": "フリーダムスタイル",
-          "bottom4_prob": 0.577
+          "bottom4_prob": 0.518
         },
         {
           "no": 9,
           "name": "コパノカーター",
-          "bottom4_prob": 0.536
+          "bottom4_prob": 0.491
         }
       ],
       "wide_candidate": {
-        "combo": "3-4",
-        "odds_low": 1.7,
-        "odds_high": 1.9
+        "combo": "3-2",
+        "odds_low": 2.9,
+        "odds_high": 3.4
       },
       "calibrated_prob": 0.2917,
       "decision": "見送り",
@@ -304,17 +145,22 @@
       "suggested_virtual_stake": null,
       "confidence": 0.69,
       "validated_recommendation": {
-        "qualifies": false,
+        "qualifies": true,
         "bet_type": "複勝",
-        "horse_no": null,
-        "horse_name": null,
-        "model_prob": null,
-        "win_odds_at_prediction": null,
-        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
-        "backtest_reference": null
+        "horse_no": 3,
+        "horse_name": "ジーティージェミル",
+        "model_prob": 0.69,
+        "win_odds_at_prediction": 1.5,
+        "place_odds_at_prediction": 1.0,
+        "breakeven_place_odds": 1.449,
+        "ev_place_per_100yen": -31.0,
+        "ev_tansho_per_100yen": null,
+        "ev_tansho_note": "単勝専用の勝率モデルが無いため単勝の期待値は算出していません(捏造防止)",
+        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当",
+        "backtest_reference": "n=386、ROI94.46%、95%信頼区間[91.65,97.05](2026-10-08〜11-11、購入時点オッズによるバックテスト。実購入の確定成績ではない)"
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "浦和",
@@ -326,7 +172,7 @@
         {
           "no": 12,
           "name": "オオカンザクラ",
-          "prob": 0.87,
+          "prob": 0.848,
           "waku": 8,
           "win_odds_at_prediction": 1.0,
           "place_odds_at_prediction": 1.0
@@ -334,69 +180,69 @@
         {
           "no": 10,
           "name": "ユウユウカルバドス",
-          "prob": 0.594,
+          "prob": 0.598,
           "waku": 7,
-          "win_odds_at_prediction": 31.0,
-          "place_odds_at_prediction": 2.1
+          "win_odds_at_prediction": 29.1,
+          "place_odds_at_prediction": 1.6
         },
         {
-          "no": 6,
-          "name": "ユウユウキュラソー",
-          "prob": 0.297,
-          "waku": 5,
-          "win_odds_at_prediction": 79.3,
-          "place_odds_at_prediction": 6.4
+          "no": 1,
+          "name": "ヴァンアール",
+          "prob": 0.334,
+          "waku": 1,
+          "win_odds_at_prediction": 68.5,
+          "place_odds_at_prediction": 2.2
         }
       ],
       "bottom4": [
         {
           "no": 3,
           "name": "レガロパラユー",
-          "bottom4_prob": 0.804
+          "bottom4_prob": 0.806
         },
         {
-          "no": 7,
-          "name": "クラフェイス",
-          "bottom4_prob": 0.601
+          "no": 4,
+          "name": "メロディア",
+          "bottom4_prob": 0.627
         },
         {
           "no": 9,
           "name": "ヴァンフロール",
-          "bottom4_prob": 0.516
+          "bottom4_prob": 0.539
         },
         {
           "no": 11,
           "name": "カンサッリス",
-          "bottom4_prob": 0.502
+          "bottom4_prob": 0.483
         }
       ],
       "wide_candidate": {
         "combo": "12-10",
-        "odds_low": 3.2,
+        "odds_low": 3.1,
         "odds_high": 3.5
       },
       "calibrated_prob": 0.4958,
       "decision": "見送り",
       "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
       "suggested_virtual_stake": null,
-      "confidence": 0.87,
+      "confidence": 0.848,
       "validated_recommendation": {
         "qualifies": true,
         "bet_type": "複勝",
         "horse_no": 12,
         "horse_name": "オオカンザクラ",
-        "model_prob": 0.87,
+        "model_prob": 0.848,
         "win_odds_at_prediction": 1.0,
         "place_odds_at_prediction": 1.0,
-        "breakeven_place_odds": 1.149,
-        "ev_place_per_100yen": -13.0,
+        "breakeven_place_odds": 1.179,
+        "ev_place_per_100yen": -15.2,
         "ev_tansho_per_100yen": null,
         "ev_tansho_note": "単勝専用の勝率モデルが無いため単勝の期待値は算出していません(捏造防止)",
         "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当",
         "backtest_reference": "n=386、ROI94.46%、95%信頼区間[91.65,97.05](2026-10-08〜11-11、購入時点オッズによるバックテスト。実購入の確定成績ではない)"
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "水沢",
@@ -410,41 +256,41 @@
           "name": "ドリームパンジャ",
           "prob": 0.587,
           "waku": 8,
-          "win_odds_at_prediction": 2.5,
-          "place_odds_at_prediction": 1.9
-        },
-        {
-          "no": 6,
-          "name": "セイシークエンス",
-          "prob": 0.547,
-          "waku": 5,
-          "win_odds_at_prediction": 5.6,
-          "place_odds_at_prediction": 1.5
+          "win_odds_at_prediction": 2.1,
+          "place_odds_at_prediction": 1.2
         },
         {
           "no": 5,
           "name": "サンエイキャノン",
-          "prob": 0.402,
+          "prob": 0.502,
           "waku": 5,
-          "win_odds_at_prediction": 6.8,
-          "place_odds_at_prediction": 1.7
+          "win_odds_at_prediction": 5.6,
+          "place_odds_at_prediction": 1.6
+        },
+        {
+          "no": 6,
+          "name": "セイシークエンス",
+          "prob": 0.414,
+          "waku": 5,
+          "win_odds_at_prediction": 7.5,
+          "place_odds_at_prediction": 1.4
         }
       ],
       "bottom4": [
         {
           "no": 9,
           "name": "ハクアイドリーム",
-          "bottom4_prob": 0.717
-        },
-        {
-          "no": 7,
-          "name": "キャビネットバトル",
-          "bottom4_prob": 0.654
+          "bottom4_prob": 0.799
         },
         {
           "no": 3,
           "name": "マロンジェム",
-          "bottom4_prob": 0.566
+          "bottom4_prob": 0.625
+        },
+        {
+          "no": 7,
+          "name": "キャビネットバトル",
+          "bottom4_prob": 0.571
         },
         {
           "no": 4,
@@ -453,9 +299,9 @@
         }
       ],
       "wide_candidate": {
-        "combo": "12-6",
-        "odds_low": 7.5,
-        "odds_high": 8.3
+        "combo": "12-5",
+        "odds_low": 3.6,
+        "odds_high": 4.1
       },
       "calibrated_prob": 0.2917,
       "decision": "見送り",
@@ -473,7 +319,7 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "浦和",
@@ -487,36 +333,36 @@
           "name": "ジュンアタック",
           "prob": 0.847,
           "waku": 7,
-          "win_odds_at_prediction": 2.3,
-          "place_odds_at_prediction": 1.8
-        },
-        {
-          "no": 2,
-          "name": "ダイメイルル",
-          "prob": 0.714,
-          "waku": 2,
-          "win_odds_at_prediction": 3.6,
-          "place_odds_at_prediction": 2.0
+          "win_odds_at_prediction": 2.5,
+          "place_odds_at_prediction": 1.0
         },
         {
           "no": 6,
           "name": "ヨドノキュート",
-          "prob": 0.548,
+          "prob": 0.7,
           "waku": 6,
-          "win_odds_at_prediction": 5.6,
-          "place_odds_at_prediction": 3.4
+          "win_odds_at_prediction": 2.8,
+          "place_odds_at_prediction": 2.2
+        },
+        {
+          "no": 2,
+          "name": "ダイメイルル",
+          "prob": 0.554,
+          "waku": 2,
+          "win_odds_at_prediction": 4.5,
+          "place_odds_at_prediction": 1.8
         }
       ],
       "bottom4": [
         {
           "no": 3,
           "name": "キタセレヤ",
-          "bottom4_prob": 0.923
+          "bottom4_prob": 0.9
         },
         {
           "no": 1,
           "name": "ルヴォンルージュ",
-          "bottom4_prob": 0.863
+          "bottom4_prob": 0.893
         },
         {
           "no": 4,
@@ -526,13 +372,13 @@
         {
           "no": 5,
           "name": "エスプラナーディ",
-          "bottom4_prob": 0.52
+          "bottom4_prob": 0.657
         }
       ],
       "wide_candidate": {
-        "combo": "7-2",
-        "odds_low": 1.9,
-        "odds_high": 2.1
+        "combo": "7-6",
+        "odds_low": 2.4,
+        "odds_high": 2.8
       },
       "calibrated_prob": 0.575,
       "decision": "見送り",
@@ -550,7 +396,7 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "水沢",
@@ -560,20 +406,12 @@
       "bet_type": "ワイド",
       "top3": [
         {
-          "no": 6,
-          "name": "ミスティユニバンス",
-          "prob": 0.659,
-          "waku": 5,
+          "no": 8,
+          "name": "ドナアフロディテ",
+          "prob": 0.619,
+          "waku": 6,
           "win_odds_at_prediction": 3.2,
-          "place_odds_at_prediction": 3.8
-        },
-        {
-          "no": 4,
-          "name": "スワトウ",
-          "prob": 0.493,
-          "waku": 4,
-          "win_odds_at_prediction": 5.0,
-          "place_odds_at_prediction": 5.2
+          "place_odds_at_prediction": 2.5
         },
         {
           "no": 1,
@@ -581,7 +419,15 @@
           "prob": 0.471,
           "waku": 1,
           "win_odds_at_prediction": 6.3,
-          "place_odds_at_prediction": 2.6
+          "place_odds_at_prediction": 1.4
+        },
+        {
+          "no": 6,
+          "name": "ミスティユニバンス",
+          "prob": 0.455,
+          "waku": 5,
+          "win_odds_at_prediction": 4.3,
+          "place_odds_at_prediction": 2.5
         }
       ],
       "bottom4": [
@@ -591,14 +437,14 @@
           "bottom4_prob": 0.656
         },
         {
-          "no": 3,
-          "name": "コスモベラエステラ",
-          "bottom4_prob": 0.577
-        },
-        {
           "no": 12,
           "name": "カールルイコ",
-          "bottom4_prob": 0.454
+          "bottom4_prob": 0.59
+        },
+        {
+          "no": 3,
+          "name": "コスモベラエステラ",
+          "bottom4_prob": 0.497
         },
         {
           "no": 5,
@@ -607,15 +453,15 @@
         }
       ],
       "wide_candidate": {
-        "combo": "6-4",
-        "odds_low": 3.4,
-        "odds_high": 4.0
+        "combo": "8-1",
+        "odds_low": 25.3,
+        "odds_high": 49.6
       },
       "calibrated_prob": 0.2917,
       "decision": "見送り",
       "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
       "suggested_virtual_stake": null,
-      "confidence": 0.659,
+      "confidence": 0.619,
       "validated_recommendation": {
         "qualifies": false,
         "bet_type": "複勝",
@@ -627,7 +473,7 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "浦和",
@@ -637,28 +483,28 @@
       "bet_type": "ワイド",
       "top3": [
         {
-          "no": 6,
-          "name": "マスターベイビー",
-          "prob": 0.806,
-          "waku": 6,
-          "win_odds_at_prediction": 2.4,
-          "place_odds_at_prediction": 1.0
-        },
-        {
           "no": 4,
           "name": "ビッグガンマシン",
-          "prob": 0.746,
+          "prob": 0.867,
           "waku": 4,
-          "win_odds_at_prediction": 3.1,
+          "win_odds_at_prediction": 2.8,
           "place_odds_at_prediction": 1.4
+        },
+        {
+          "no": 6,
+          "name": "マスターベイビー",
+          "prob": 0.677,
+          "waku": 6,
+          "win_odds_at_prediction": 2.9,
+          "place_odds_at_prediction": 1.0
         },
         {
           "no": 7,
           "name": "サヨノマティーニ",
           "prob": 0.497,
           "waku": 7,
-          "win_odds_at_prediction": 4.6,
-          "place_odds_at_prediction": 2.0
+          "win_odds_at_prediction": 4.0,
+          "place_odds_at_prediction": 1.9
         }
       ],
       "bottom4": [
@@ -684,15 +530,15 @@
         }
       ],
       "wide_candidate": {
-        "combo": "6-4",
-        "odds_low": 1.7,
-        "odds_high": 2.1
+        "combo": "4-6",
+        "odds_low": 2.0,
+        "odds_high": 2.5
       },
       "calibrated_prob": 0.575,
       "decision": "見送り",
       "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
       "suggested_virtual_stake": null,
-      "confidence": 0.806,
+      "confidence": 0.867,
       "validated_recommendation": {
         "qualifies": false,
         "bet_type": "複勝",
@@ -704,7 +550,7 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "名古屋",
@@ -718,7 +564,7 @@
           "name": "ブラックシュタール",
           "prob": 0.755,
           "waku": 3,
-          "win_odds_at_prediction": 1.4,
+          "win_odds_at_prediction": 1.5,
           "place_odds_at_prediction": 1.3
         },
         {
@@ -726,16 +572,16 @@
           "name": "サンダーブラック",
           "prob": 0.589,
           "waku": 8,
-          "win_odds_at_prediction": 7.2,
-          "place_odds_at_prediction": 2.2
+          "win_odds_at_prediction": 3.9,
+          "place_odds_at_prediction": 1.3
         },
         {
-          "no": 9,
-          "name": "マグダル",
-          "prob": 0.491,
-          "waku": 8,
-          "win_odds_at_prediction": 8.9,
-          "place_odds_at_prediction": 1.7
+          "no": 7,
+          "name": "ロジャールンディー",
+          "prob": 0.464,
+          "waku": 7,
+          "win_odds_at_prediction": 6.6,
+          "place_odds_at_prediction": 2.2
         }
       ],
       "bottom4": [
@@ -745,25 +591,25 @@
           "bottom4_prob": 0.7
         },
         {
-          "no": 1,
-          "name": "キジルクーム",
-          "bottom4_prob": 0.632
+          "no": 8,
+          "name": "ゴールデンシャイナ",
+          "bottom4_prob": 0.7
         },
         {
           "no": 5,
           "name": "ホープソアーズハイ",
-          "bottom4_prob": 0.621
+          "bottom4_prob": 0.693
         },
         {
-          "no": 8,
-          "name": "ゴールデンシャイナ",
-          "bottom4_prob": 0.582
+          "no": 1,
+          "name": "キジルクーム",
+          "bottom4_prob": 0.576
         }
       ],
       "wide_candidate": {
         "combo": "3-10",
-        "odds_low": 2.0,
-        "odds_high": 3.0
+        "odds_low": 2.2,
+        "odds_high": 2.7
       },
       "calibrated_prob": 0.4538,
       "decision": "見送り",
@@ -776,7 +622,7 @@
         "horse_no": 3,
         "horse_name": "ブラックシュタール",
         "model_prob": 0.755,
-        "win_odds_at_prediction": 1.4,
+        "win_odds_at_prediction": 1.5,
         "place_odds_at_prediction": 1.3,
         "breakeven_place_odds": 1.324,
         "ev_place_per_100yen": -1.8,
@@ -786,37 +632,37 @@
         "backtest_reference": "n=386、ROI94.46%、95%信頼区間[91.65,97.05](2026-10-08〜11-11、購入時点オッズによるバックテスト。実購入の確定成績ではない)"
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
     },
     {
       "track": "水沢",
       "race_no": 8,
       "post_time": "14:35",
-      "頭数": 11,
+      "頭数": 12,
       "bet_type": "ワイド",
       "top3": [
         {
-          "no": 1,
-          "name": "フェズカズマ",
-          "prob": 0.696,
-          "waku": 1,
-          "win_odds_at_prediction": 4.5,
-          "place_odds_at_prediction": 2.0
-        },
-        {
           "no": 11,
           "name": "ロッキータイタン",
-          "prob": 0.506,
+          "prob": 0.589,
           "waku": 8,
-          "win_odds_at_prediction": 5.1,
-          "place_odds_at_prediction": 3.4
+          "win_odds_at_prediction": 4.9,
+          "place_odds_at_prediction": 2.7
         },
         {
-          "no": 8,
-          "name": "コルヴィーナ",
-          "prob": 0.385,
-          "waku": 6,
-          "win_odds_at_prediction": 6.7,
+          "no": 1,
+          "name": "フェズカズマ",
+          "prob": 0.571,
+          "waku": 1,
+          "win_odds_at_prediction": 5.6,
+          "place_odds_at_prediction": 2.1
+        },
+        {
+          "no": 5,
+          "name": "ビッグシシールーフ",
+          "prob": 0.441,
+          "waku": 5,
+          "win_odds_at_prediction": 6.6,
           "place_odds_at_prediction": 3.4
         }
       ],
@@ -824,34 +670,34 @@
         {
           "no": 12,
           "name": "アンテニトルス",
-          "bottom4_prob": 0.693
+          "bottom4_prob": 0.618
         },
         {
           "no": 2,
           "name": "リリーピンシャー",
-          "bottom4_prob": 0.549
+          "bottom4_prob": 0.478
         },
         {
           "no": 10,
           "name": "ヤマニンラリアンス",
-          "bottom4_prob": 0.442
+          "bottom4_prob": 0.456
         },
         {
-          "no": 5,
-          "name": "ビッグシシールーフ",
-          "bottom4_prob": 0.332
+          "no": 7,
+          "name": "クレナイノヒメ",
+          "bottom4_prob": 0.34
         }
       ],
       "wide_candidate": {
-        "combo": "1-11",
-        "odds_low": 3.4,
-        "odds_high": 4.4
+        "combo": "11-1",
+        "odds_low": 3.2,
+        "odds_high": 4.1
       },
       "calibrated_prob": 0.2917,
       "decision": "見送り",
       "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
       "suggested_virtual_stake": null,
-      "confidence": 0.696,
+      "confidence": 0.589,
       "validated_recommendation": {
         "qualifies": false,
         "bet_type": "複勝",
@@ -863,22 +709,253 @@
         "backtest_reference": null
       },
       "model_version": "model_e_top3",
-      "predicted_at": "2026-12-21 12:10"
+      "predicted_at": "2026-12-21 12:35"
+    },
+    {
+      "track": "佐賀",
+      "race_no": 1,
+      "post_time": "14:45",
+      "頭数": 6,
+      "bet_type": "ワイド",
+      "top3": [
+        {
+          "no": 5,
+          "name": "ジュノーテソーロ",
+          "prob": 0.909,
+          "waku": 5,
+          "win_odds_at_prediction": 1.8,
+          "place_odds_at_prediction": 1.0
+        },
+        {
+          "no": 8,
+          "name": "プレアサンダー",
+          "prob": 0.785,
+          "waku": 8,
+          "win_odds_at_prediction": 4.2,
+          "place_odds_at_prediction": 1.9
+        },
+        {
+          "no": 2,
+          "name": "カシノカゲマル",
+          "prob": 0.511,
+          "waku": 2,
+          "win_odds_at_prediction": 5.2,
+          "place_odds_at_prediction": 2.5
+        }
+      ],
+      "bottom4": [
+        {
+          "no": 9,
+          "name": "ヒロサカエ",
+          "bottom4_prob": 0.898
+        },
+        {
+          "no": 7,
+          "name": "マナクキニ",
+          "bottom4_prob": 0.891
+        },
+        {
+          "no": 6,
+          "name": "シナノエレガンス",
+          "bottom4_prob": 0.773
+        },
+        {
+          "no": 2,
+          "name": "カシノカゲマル",
+          "bottom4_prob": 0.707
+        }
+      ],
+      "wide_candidate": {
+        "combo": "5-8",
+        "odds_low": 14.9,
+        "odds_high": 19.5
+      },
+      "calibrated_prob": 0.575,
+      "decision": "見送り",
+      "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
+      "suggested_virtual_stake": null,
+      "confidence": 0.909,
+      "validated_recommendation": {
+        "qualifies": false,
+        "bet_type": "複勝",
+        "horse_no": null,
+        "horse_name": null,
+        "model_prob": null,
+        "win_odds_at_prediction": null,
+        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
+        "backtest_reference": null
+      },
+      "model_version": "model_e_top3",
+      "predicted_at": "2026-12-21 12:35"
+    },
+    {
+      "track": "浦和",
+      "race_no": 6,
+      "post_time": "14:50",
+      "頭数": 11,
+      "bet_type": "ワイド",
+      "top3": [
+        {
+          "no": 7,
+          "name": "ゴールドアイリーン",
+          "prob": 0.683,
+          "waku": 6,
+          "win_odds_at_prediction": 2.3,
+          "place_odds_at_prediction": 1.0
+        },
+        {
+          "no": 11,
+          "name": "エイシンピヴォット",
+          "prob": 0.581,
+          "waku": 8,
+          "win_odds_at_prediction": 3.3,
+          "place_odds_at_prediction": 1.2
+        },
+        {
+          "no": 10,
+          "name": "ホウオウバトラー",
+          "prob": 0.485,
+          "waku": 8,
+          "win_odds_at_prediction": 10.8,
+          "place_odds_at_prediction": 1.9
+        }
+      ],
+      "bottom4": [
+        {
+          "no": 9,
+          "name": "センチュリーラヴ",
+          "bottom4_prob": 0.725
+        },
+        {
+          "no": 1,
+          "name": "ナムラステラ",
+          "bottom4_prob": 0.612
+        },
+        {
+          "no": 6,
+          "name": "ブライトホウショウ",
+          "bottom4_prob": 0.548
+        },
+        {
+          "no": 5,
+          "name": "リリーボレア",
+          "bottom4_prob": 0.505
+        }
+      ],
+      "wide_candidate": {
+        "combo": "7-11",
+        "odds_low": 3.8,
+        "odds_high": 4.6
+      },
+      "calibrated_prob": 0.4454,
+      "decision": "見送り",
+      "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
+      "suggested_virtual_stake": null,
+      "confidence": 0.683,
+      "validated_recommendation": {
+        "qualifies": false,
+        "bet_type": "複勝",
+        "horse_no": null,
+        "horse_name": null,
+        "model_prob": null,
+        "win_odds_at_prediction": null,
+        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
+        "backtest_reference": null
+      },
+      "model_version": "model_e_top3",
+      "predicted_at": "2026-12-21 12:35"
+    },
+    {
+      "track": "名古屋",
+      "race_no": 2,
+      "post_time": "15:00",
+      "頭数": 11,
+      "bet_type": "ワイド",
+      "top3": [
+        {
+          "no": 9,
+          "name": "アヴェンタ",
+          "prob": 0.748,
+          "waku": 7,
+          "win_odds_at_prediction": 5.4,
+          "place_odds_at_prediction": 1.7
+        },
+        {
+          "no": 4,
+          "name": "プリンセスナツキ",
+          "prob": 0.728,
+          "waku": 4,
+          "win_odds_at_prediction": 5.4,
+          "place_odds_at_prediction": 2.7
+        },
+        {
+          "no": 11,
+          "name": "ヘルツクライス",
+          "prob": 0.457,
+          "waku": 8,
+          "win_odds_at_prediction": 5.7,
+          "place_odds_at_prediction": 8.4
+        }
+      ],
+      "bottom4": [
+        {
+          "no": 1,
+          "name": "モッツァレラ",
+          "bottom4_prob": 0.672
+        },
+        {
+          "no": 5,
+          "name": "ササクレナイ",
+          "bottom4_prob": 0.616
+        },
+        {
+          "no": 3,
+          "name": "ダイユーホーク",
+          "bottom4_prob": 0.583
+        },
+        {
+          "no": 2,
+          "name": "グリーズキャット",
+          "bottom4_prob": 0.426
+        }
+      ],
+      "wide_candidate": {
+        "combo": "9-4",
+        "odds_low": 18.5,
+        "odds_high": 21.2
+      },
+      "calibrated_prob": 0.575,
+      "decision": "見送り",
+      "reason": "購入判断の品質ゲート(6条件)により見送り: 条件1(独立した未使用データでの有効性確認)が未成立。既存A〜G・新C・LightGBM・Ver.2のいずれも、95%信頼区間下限が100%を上回ったことがない(research/strategy_lab/QUALITY_GATE_20261103.md参照)。",
+      "suggested_virtual_stake": null,
+      "confidence": 0.748,
+      "validated_recommendation": {
+        "qualifies": false,
+        "bet_type": "複勝",
+        "horse_no": null,
+        "horse_name": null,
+        "model_prob": null,
+        "win_odds_at_prediction": null,
+        "reason": "既存ベストフィルター(複勝・予測1位・単勝オッズ1.0〜1.5倍)に該当する馬がいない",
+        "backtest_reference": null
+      },
+      "model_version": "model_e_top3",
+      "predicted_at": "2026-12-21 12:35"
     }
   ],
   "total_races_scheduled": 60,
-  "total_races_finished": 3,
-  "total_races_unpredictable": 46,
+  "total_races_finished": 5,
+  "total_races_unpredictable": 43,
   "odds_age_minutes": 0.0,
   "odds_stale": false,
-  "n_deferred_far_future_races": 44,
+  "n_deferred_far_future_races": 40,
   "verified_roi_status": "回収率100%超えの統計的根拠は確認されていません(直近の時系列バックテストn=1,767件、95%信頼区間上限84.7%)。",
   "model_confirmed_profitable": false,
   "history_summary": {
-    "n_published_total": 1856,
-    "n_skipped": 1856,
+    "n_published_total": 1859,
+    "n_skipped": 1859,
     "n_bought": 0,
-    "n_confirmed": 1778,
+    "n_confirmed": 1779,
     "roi_bought": null
   }
 }
